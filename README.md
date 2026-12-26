@@ -47,3 +47,11 @@
 6. 启动 ComfyUI。启动日志应出现 `Adding extra search path ...`，模型下拉框里能看到原来的名字。
 
 custom nodes 的名称、仓库与提交见 [custom_nodes.txt](custom_nodes.txt)。本仓库不包含模型来源与许可证的逐项核对；如果再分发某个模型，请先确认其来源和许可证。
+
+## 本机已执行（2026-12-26）
+
+- 原来的 `~/dev/ComfyUI/models` 整体移到 `~/dev/ComfyUI-Models`；`~/dev/ComfyUI/models` 保留上游占位文件，并为 `facerestore_models`、`insightface`、`nsfw_detector`、`ultralytics`、`facedetection` 建了指向新位置的软链接。
+- 已在 `~/dev/ComfyUI/extra_model_paths.yaml` 写好本机配置（该文件不进上游仓库；`git status` 仍干净）。
+- 用 `main.py --quick-test-for-ci --cpu --disable-partner-nodes` 启动自检通过（exit 0）。日志中出现 `Adding extra search path ... /Users/jenny/dev/ComfyUI-Models/...`，ReActor / WanVideoWrapper 等 custom node 正常加载；原有 KJNodes 的 PatchTritonVAE 因未安装 triton 被跳过的 warning 与本次移动无关。
+- `python3 scripts/verify_models.py` 核对 31/31 文件大小一致；SHA256 已写入 `models.manifest.json`。
+- 本仓库已推到 GitHub（main）。模型没有上传。
