@@ -1,0 +1,37 @@
+# 复制到 ~/dev/ComfyUI/extra_model_paths.yaml 后使用；base_path 按自己的机器改。
+# ComfyUI 额外模型路径（本机，2026-12-26）
+# ComfyUI/models 里的模型已移到 ../ComfyUI-Models；本文件让模型仍出现在原来的模型列表里。
+# 该文件本身被 ComfyUI 的 .gitignore 忽略，不会进入上游仓库。
+comfyui_models:
+  base_path: ~/dev/ComfyUI-Models
+
+  checkpoints: checkpoints
+  configs: configs
+  loras: loras
+  vae: vae
+  text_encoders: |
+    text_encoders
+    clip
+  diffusion_models: |
+    diffusion_models
+    unet
+  clip_vision: clip_vision
+  style_models: style_models
+  embeddings: embeddings
+  diffusers: diffusers
+  vae_approx: vae_approx
+  controlnet: |
+    controlnet
+    t2i_adapter
+  gligen: gligen
+  upscale_models: upscale_models
+  latent_upscale_models: latent_upscale_models
+  hypernetworks: hypernetworks
+  photomaker: photomaker
+  model_patches: model_patches
+  audio_encoders: audio_encoders
+  background_removal: background_removal
+  frame_interpolation: frame_interpolation
+  geometry_estimation: geometry_estimation
+  optical_flow: optical_flow
+  detection: detection

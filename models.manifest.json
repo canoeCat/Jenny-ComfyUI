@@ -1,0 +1,227 @@
+{
+  "generatedAt": "2026-12-26T16:41:20+08:00",
+  "modelsRoot": "~/dev/ComfyUI-Models",
+  "comfyuiCommit": "42664106",
+  "totalFiles": 31,
+  "totalBytes": 132736693784,
+  "notes": "只列模型权重文件；不含 ComfyUI 自带的 configs 和占位文件。来源和许可证未逐项登记，再分发前核对。",
+  "models": [
+    {
+      "family": "Flux.1 schnell",
+      "path": "clip/clip_l.safetensors",
+      "bytes": 246144152,
+      "sha256": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd",
+      "mtime": "2026-10-03T19:51:34+08:00"
+    },
+    {
+      "family": "Qwen-Image-Edit 2511",
+      "path": "clip/qwen_image_edit/model-00001-of-00004.safetensors",
+      "bytes": 4968243304,
+      "sha256": "d725335e4ea2399be706469e4b8807716a8fa64bd03468252e9f7acf2415fee4",
+      "mtime": "2026-10-07T00:02:10+08:00"
+    },
+    {
+      "family": "Qwen-Image-Edit 2511",
+      "path": "clip/qwen_image_edit/model-00002-of-00004.safetensors",
+      "bytes": 4991495816,
+      "sha256": "b1830db6908dcc76df3a71492acbcf2b8cac130114cf1f3c2d9edae8de8c6de3",
+      "mtime": "2026-10-07T00:05:52+08:00"
+    },
+    {
+      "family": "Qwen-Image-Edit 2511",
+      "path": "clip/qwen_image_edit/model-00003-of-00004.safetensors",
+      "bytes": 4932751040,
+      "sha256": "09c1807c6d00d7cab94f7db39d4c02ebb8537225ccde383861ac48db97945aa6",
+      "mtime": "2026-10-06T23:55:26+08:00"
+    },
+    {
+      "family": "Qwen-Image-Edit 2511",
+      "path": "clip/qwen_image_edit/model-00004-of-00004.safetensors",
+      "bytes": 1691924384,
+      "sha256": "5dd068336d14d45ffb43cef374d286cc6ba9d8741b028f90a7d040d847961f4a",
+      "mtime": "2026-10-06T23:54:16+08:00"
+    },
+    {
+      "family": "Flux.1 schnell",
+      "path": "clip/t5xxl_fp8_e4m3fn.safetensors",
+      "bytes": 4893934904,
+      "sha256": "7d330da4816157540d6bb7838bf63a0f02f573fc48ca4d8de34bb0cbfd514f09",
+      "mtime": "2026-10-03T19:51:46+08:00"
+    },
+    {
+      "family": "Wan 2.1 I2V 14B",
+      "path": "clip/wan_i2v/models_t5_umt5-xxl-enc-bf16.pth",
+      "bytes": 11361920418,
+      "sha256": "7cace0da2b446bbbbc57d031ab6cf163a3d59b366da94e5afe36745b746fd81d",
+      "mtime": "2026-10-07T01:54:02+08:00"
+    },
+    {
+      "family": "Wan 2.1 I2V 14B",
+      "path": "clip_vision/clip_vision_h.safetensors",
+      "bytes": 1264219396,
+      "sha256": "64a7ef761bfccbadbaa3da77366aac4185a6c58fa5de5f589b42a65bcc21f161",
+      "mtime": "2026-10-08T18:31:52+08:00"
+    },
+    {
+      "family": "Wan 2.1 I2V 14B",
+      "path": "clip_vision/models_clip_open_clip-xlm-roberta-large-vit-huge-14.pth",
+      "bytes": 4772359047,
+      "sha256": "628c9998b613391f193eb67ff68da9667d75f492911e4eb3decf23460a158c38",
+      "mtime": "2026-10-07T01:54:19+08:00"
+    },
+    {
+      "family": "Wan 2.1 I2V 14B",
+      "path": "diffusion_models/Wan2_1-I2V-14B-720P_fp8_e4m3fn.safetensors",
+      "bytes": 16993877896,
+      "sha256": "993d4cf51527a2fdc3b9079efa636cf6ccd8bca063cc695fcc64ed4b4e739305",
+      "mtime": "2026-10-08T20:35:04+08:00"
+    },
+    {
+      "family": "Flux.1 schnell",
+      "path": "diffusion_models/flux1-schnell-fp8-e4m3fn.safetensors",
+      "bytes": 11891329784,
+      "sha256": "bbdfba27fed8ff3be237523fb37b83821a6c4bbaa1db43ef9288767d0e4042fb",
+      "mtime": "2026-10-03T17:50:31+08:00"
+    },
+    {
+      "family": "Qwen-Image-Edit 2511",
+      "path": "diffusion_models/qwen-image-edit-2511-Q6_K.gguf",
+      "bytes": 16852417120,
+      "sha256": "fdc28e5b8f7d9cfe0399fd1700c375f25f000fc4159bbdb0d4a809ae898eb759",
+      "mtime": "2026-10-07T00:01:19+08:00"
+    },
+    {
+      "family": "Qwen-Image-Edit 2511",
+      "path": "diffusion_models/qwen_image_edit_2511_int8_convrot.safetensors",
+      "bytes": 20499083824,
+      "sha256": "11b5af5ac601821d73930c84846c9a158e67177356daf927ce1c8d10f3963829",
+      "mtime": "2026-10-07T19:26:44+08:00"
+    },
+    {
+      "family": "Wan 2.1 I2V 14B",
+      "path": "diffusion_models/wan2.1-i2v-14b-720p-Q6_K.gguf",
+      "bytes": 14233779584,
+      "sha256": "630cf28ced7dc3fab21113fd22915d0e825aa7a1eadbc6992d6e9abf5625a158",
+      "mtime": "2026-10-07T02:24:36+08:00"
+    },
+    {
+      "family": "ReActor / 人脸检测",
+      "path": "facedetection/detection_Resnet50_Final.pth",
+      "bytes": 109497761,
+      "sha256": "6d1de9c2944f2ccddca5f5e010ea5ae64a39845a86311af6fdf30841b0a5a16d",
+      "mtime": "2026-10-06T20:13:54+08:00"
+    },
+    {
+      "family": "ReActor / 人脸检测",
+      "path": "facedetection/parsing_parsenet.pth",
+      "bytes": 85331193,
+      "sha256": "3d558d8d0e42c20224f13cf5a29c79eba2d59913419f945545d8cf7b72920de2",
+      "mtime": "2026-10-06T20:14:03+08:00"
+    },
+    {
+      "family": "ReActor / 人脸检测",
+      "path": "facerestore_models/GFPGANv1.4.pth",
+      "bytes": 348632874,
+      "sha256": "e2cd4703ab14f4d01fd1383a8a8b266f9a5833dacee8e6a79d3bf21a1b6be5ad",
+      "mtime": "2026-10-06T18:46:43+08:00"
+    },
+    {
+      "family": "ReActor / 人脸检测",
+      "path": "insightface/inswapper_128_fp16.onnx",
+      "bytes": 277288649,
+      "sha256": "32031dbe50398c1beffa9daadaec8dd7ae9529d8314a0307b45a4987497f8494",
+      "mtime": "2026-10-06T19:15:56+08:00"
+    },
+    {
+      "family": "ReActor / 人脸检测",
+      "path": "insightface/models/buffalo_l/1k3d68.onnx",
+      "bytes": 143607619,
+      "sha256": "df5c06b8a0c12e422b2ed8947b8869faa4105387f199c477af038aa01f9a45cc",
+      "mtime": "2026-10-06T20:13:30+08:00"
+    },
+    {
+      "family": "ReActor / 人脸检测",
+      "path": "insightface/models/buffalo_l/2d106det.onnx",
+      "bytes": 5030888,
+      "sha256": "f001b856447c413801ef5c42091ed0cd516fcd21f2d6b79635b1e733a7109dbf",
+      "mtime": "2026-10-06T20:13:30+08:00"
+    },
+    {
+      "family": "ReActor / 人脸检测",
+      "path": "insightface/models/buffalo_l/det_10g.onnx",
+      "bytes": 16923827,
+      "sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+      "mtime": "2026-10-06T20:13:30+08:00"
+    },
+    {
+      "family": "ReActor / 人脸检测",
+      "path": "insightface/models/buffalo_l/genderage.onnx",
+      "bytes": 1322532,
+      "sha256": "4fde69b1c810857b88c64a335084f1c3fe8f01246c9a191b48c7bb756d6652fb",
+      "mtime": "2026-10-06T20:13:30+08:00"
+    },
+    {
+      "family": "ReActor / 人脸检测",
+      "path": "insightface/models/buffalo_l/w600k_r50.onnx",
+      "bytes": 174383860,
+      "sha256": "4c06341c33c2ca1f86781dab0e829f88ad5b64be9fba56e56bc9ebdefc619e43",
+      "mtime": "2026-10-06T20:13:31+08:00"
+    },
+    {
+      "family": "Qwen-Image-Edit 2511",
+      "path": "loras/Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors",
+      "bytes": 849608296,
+      "sha256": "22226e8d05d354bb356627d428809f5afd7819399b077238a2b70a82883a904f",
+      "mtime": "2026-10-07T19:27:15+08:00"
+    },
+    {
+      "family": "ReActor / 人脸检测",
+      "path": "nsfw_detector/vit-base-nsfw-detector/model.safetensors",
+      "bytes": 344391328,
+      "sha256": "266efb8bf67c1e865a577222fbbd6ddb149b9e00ba0d2b50466a034837f026a4",
+      "mtime": "2026-10-06T20:13:01+08:00"
+    },
+    {
+      "family": "Qwen-Image-Edit 2511",
+      "path": "text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "bytes": 9384670680,
+      "sha256": "cb5636d852a0ea6a9075ab1bef496c0db7aef13c02350571e388aea959c5c0b4",
+      "mtime": "2026-10-07T19:27:06+08:00"
+    },
+    {
+      "family": "ReActor / 人脸检测",
+      "path": "ultralytics/bbox/face_yolov8m.pt",
+      "bytes": 51996128,
+      "sha256": "e3893a92c5c1907136b6cc75404094db767c1e0cfefe1b43e87dad72af2e4c9f",
+      "mtime": "2026-10-06T18:46:23+08:00"
+    },
+    {
+      "family": "Flux.1 schnell",
+      "path": "vae/ae.safetensors",
+      "bytes": 335304388,
+      "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+      "mtime": "2026-10-03T17:50:41+08:00"
+    },
+    {
+      "family": "Qwen-Image-Edit 2511",
+      "path": "vae/qwen_image_edit/diffusion_pytorch_model.safetensors",
+      "bytes": 253806966,
+      "sha256": "0c8bc8b758c649abef9ea407b95408389a3b2f610d0d10fcb054fe171d0a8344",
+      "mtime": "2026-10-07T00:10:11+08:00"
+    },
+    {
+      "family": "Qwen-Image-Edit 2511",
+      "path": "vae/qwen_image_vae.safetensors",
+      "bytes": 253806246,
+      "sha256": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+      "mtime": "2026-10-07T19:27:24+08:00"
+    },
+    {
+      "family": "Wan 2.1 I2V 14B",
+      "path": "vae/wan_i2v/Wan2.1_VAE.pth",
+      "bytes": 507609880,
+      "sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+      "mtime": "2026-10-07T01:51:48+08:00"
+    }
+  ]
+}

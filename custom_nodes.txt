@@ -1,0 +1,7 @@
+# 2026-12-26 本机 ComfyUI/custom_nodes 下的插件
+# 名称 | 仓库 | 当前提交 | 备注
+ComfyUI-GGUF | https://github.com/city96/ComfyUI-GGUF.git | 6ea2651 |
+ComfyUI-KJNodes | https://github.com/kijai/ComfyUI-KJNodes.git | d3cfe21 |
+ComfyUI-ReActor | https://github.com/Gourieff/ComfyUI-ReActor.git | a12c5b1 |
+ComfyUI-VideoHelperSuite | https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite.git | 4d907be |
+ComfyUI-WanVideoWrapper | https://github.com/kijai/ComfyUI-WanVideoWrapper.git | 088128b | 有本地修改 wanvideo/modules/model.py（未提交）
